@@ -1,8 +1,10 @@
 # Playwright-BDD E2E Test Automation Framework
 
+[![E2E Tests](https://github.com/christobj/playwright-bdd-e2e-framework/actions/workflows/e2e-tests.yml/badge.svg)](https://github.com/christobj/playwright-bdd-e2e-framework/actions/workflows/e2e-tests.yml)
+
 ## 📌 Overview
 
-End-to-end test automation framework built with **playwright-bdd** (Gherkin `.feature` files compiled into real `@playwright/test` specs) targeting [automationexercise.com](https://automationexercise.com/), a public demo e-commerce site. This is a sibling project to [playwright-cucumber-e2e-framework](https://github.com/christobj/playwright-cucumber-e2e-framework), built with the modern `playwright-bdd` runner instead of classic `@cucumber/cucumber`, to demonstrate both approaches.
+End-to-end test automation framework built with **playwright-bdd** (Gherkin `.feature` files compiled into real `@playwright/test` specs) targeting [automationexercise.com](https://automationexercise.com/), a public demo e-commerce site.
 
 ## 🛠️ Tech Stack
 
@@ -51,7 +53,7 @@ npm run test:headed         # headed mode
 npm run test:debug          # Playwright inspector
 ```
 
-Browser selection uses Playwright's native `--project` flag (see `playwright.config.js`) rather than a custom env var — one less moving part than the classic-cucumber sibling repo.
+Browser selection uses Playwright's native `--project` flag, configured in `playwright.config.js`.
 
 ## 🌍 Environment Configuration
 
