@@ -1,0 +1,46 @@
+{
+  "name": "playwright-bdd-e2e-framework",
+  "version": "1.0.0",
+  "description": "Playwright-bdd end-to-end test automation framework for https://automationexercise.com/",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "bddgen && playwright test",
+    "test:chromium": "bddgen && playwright test --project=chromium",
+    "test:firefox": "bddgen && playwright test --project=firefox",
+    "test:webkit": "bddgen && playwright test --project=webkit",
+    "test:headed": "bddgen && playwright test --headed",
+    "test:debug": "bddgen && playwright test --debug",
+    "report:open": "playwright show-report",
+    "lint": "eslint .",
+    "lint.fix": "eslint . --fix",
+    "format": "prettier --check .",
+    "format.fix": "prettier --write .",
+    "prepare": "husky"
+  },
+  "keywords": [
+    "playwright",
+    "playwright-bdd",
+    "bdd",
+    "e2e",
+    "automation"
+  ],
+  "author": "Christob",
+  "license": "MIT",
+  "dependencies": {
+    "@playwright/test": "^1.61.1",
+    "dotenv": "^16.4.5",
+    "playwright-bdd": "^9.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@faker-js/faker": "^9.3.0",
+    "eslint": "^9.17.0",
+    "eslint-config-prettier": "^9.1.0",
+    "globals": "^15.14.0",
+    "husky": "^9.1.7",
+    "prettier": "^3.4.2"
+  }
+}
